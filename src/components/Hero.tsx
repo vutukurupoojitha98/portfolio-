@@ -98,7 +98,7 @@ export default function Hero({ onOpenResume }: HeroProps) {
         </h1>
         <br />
         <br />
-        <h5 className="year">Poojitha Vutukuru | Software Engineer</h5>
+        <h5 className="year">Poojitha Vutukuru | Senior Software Engineer</h5>
         <br />
         <div className="hero-buttons">
           <a

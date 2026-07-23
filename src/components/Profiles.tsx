@@ -82,36 +82,6 @@ export default function Profiles() {
             <p>Commit</p>
           </div>
         </a>
-
-        <a
-          href="https://leetcode.com/poojithavutukuru"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="profile-card"
-        >
-          <div className="profile-icon">
-            <i className="devicon-leetcode-plain colored"></i>
-          </div>
-          <div className="profile-info">
-            <h3>LeetCode</h3>
-            <p>Compete</p>
-          </div>
-        </a>
-
-        <a
-          href="https://hackerrank.com/poojithavutukuru"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="profile-card"
-        >
-          <div className="profile-icon">
-            <i className="fa-brands fa-hackerrank" style={{ color: "#2ec866" }}></i>
-          </div>
-          <div className="profile-info">
-            <h3>HackerRank</h3>
-            <p>Code</p>
-          </div>
-        </a>
       </div>
       <br />
       <p className="profile-note">

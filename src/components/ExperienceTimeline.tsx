@@ -20,7 +20,7 @@ const experienceData: TimelineItemData[] = [
     number: "01",
     company: "SoFi",
     logo: "Sofi_Icon.png",
-    role: "Software Engineer",
+    role: "Senior Software Engineer",
     duration: "JAN 2025 – PRESENT",
     description: [
       "Developed scalable microservices using Java 17, Spring Boot, and REST APIs, enabling secure processing of high-volume financial transactions with 99.95% system availability.",

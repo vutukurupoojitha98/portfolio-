@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Poojitha Vutukuru | Software Engineer",
+  title: "Poojitha Vutukuru | Senior Software Engineer",
   description:
-    "Personal Portfolio of Poojitha Vutukuru, a Software Engineer. Explore my enterprise backend microservices projects, technical skills, and professional journey.",
+    "Personal Portfolio of Poojitha Vutukuru, a Senior Software Engineer. Explore my enterprise backend microservices projects, technical skills, and professional journey.",
   openGraph: {
     type: "website",
-    title: "Poojitha Vutukuru | Software Engineer",
+    title: "Poojitha Vutukuru | Senior Software Engineer",
     description:
-      "Personal Portfolio of Poojitha Vutukuru, a Software Engineer. Explore my enterprise backend microservices projects, technical skills, and professional journey.",
+      "Personal Portfolio of Poojitha Vutukuru, a Senior Software Engineer. Explore my enterprise backend microservices projects, technical skills, and professional journey.",
     images: [
       {
         url: "https://raw.githubusercontent.com/arshbibhaw/DevHQ-Personal-Portfolio-Website/main/portfolio_assests/DevHQ_Favicon.jpg",

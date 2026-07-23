@@ -58,7 +58,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               POOJITHA VUTUKURU
             </h1>
             <p className="text-[#a855f7] font-semibold tracking-wider text-sm mt-1 uppercase">
-              Software Engineer
+              Senior Software Engineer
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-xs text-gray-400 mt-3 font-medium">
               <span>
@@ -82,7 +82,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               Professional Summary
             </h3>
             <p className="text-gray-300 text-sm">
-              Software Engineer with 5 years of experience designing, developing, and deploying scalable enterprise applications across banking and technology consulting environments. Strong expertise in backend development, cloud-native architectures, microservices, RESTful APIs, and distributed systems using Java technologies. Proven track record of improving application performance, automating deployments, and delivering secure, high-availability solutions in Agile environments. Experienced collaborating with cross-functional teams, stakeholders, and global delivery models to deliver business-critical applications on time and within scope. Adept at leveraging modern DevOps practices and cloud platforms to optimize software delivery and operational efficiency.
+              Senior Software Engineer with 5 years of experience designing, developing, and deploying scalable enterprise applications across banking and technology consulting environments. Strong expertise in backend development, cloud-native architectures, microservices, RESTful APIs, and distributed systems using Java technologies. Proven track record of improving application performance, automating deployments, and delivering secure, high-availability solutions in Agile environments. Experienced collaborating with cross-functional teams, stakeholders, and global delivery models to deliver business-critical applications on time and within scope. Adept at leveraging modern DevOps practices and cloud platforms to optimize software delivery and operational efficiency.
             </p>
           </div>
 
@@ -142,7 +142,7 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
               <div className="flex justify-between items-start flex-wrap gap-1 mb-2">
                 <div>
                   <h4 className="text-sm font-bold text-white">SoFi</h4>
-                  <p className="text-xs text-[#a855f7] italic">Software Engineer</p>
+                  <p className="text-xs text-[#a855f7] italic">Senior Software Engineer</p>
                 </div>
                 <span className="text-xs text-gray-400 font-medium">
                   Jan 2025 – Present | San Francisco, CA
@@ -209,6 +209,64 @@ export default function ResumeModal({ isOpen, onClose }: ResumeModalProps) {
                 <li>Participated in full SDLC activities including requirement analysis, development, testing, and production support in an Agile Scrum environment.</li>
                 <li>Deployed and monitored applications using Microsoft Azure (Azure App Services, Azure DevOps, Azure SQL Database, Azure Monitor) ensuring high availability and system reliability.</li>
                 <li>Developed unit and integration test cases using JUnit and Mockito, improving code quality and reducing post-release defects.</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Key Projects */}
+          <div className="mb-6">
+            <h3 className="text-xs font-bold uppercase tracking-widest text-[#a855f7] mb-3 border-b border-white/5 pb-1">
+              Key Projects
+            </h3>
+
+            {/* AI Production Intelligence Platform */}
+            <div className="mb-4">
+              <div className="flex justify-between items-start flex-wrap gap-1 mb-1">
+                <h4 className="text-sm font-bold text-white">AI Production Intelligence Platform <span className="text-xs text-gray-400 font-normal">(Personal Project)</span></h4>
+              </div>
+              <p className="text-xs text-[#a855f7] italic mb-1.5 font-mono">
+                Tech Stack: Python, React, MongoDB, JWT, REST APIs, Apache Kafka, Kubernetes, Docker, Claude Sonnet 4.5, PyTest, Playwright
+              </p>
+              <ul className="list-disc pl-4 text-xs text-gray-300 space-y-1">
+                <li>Architected and developed an enterprise-grade AI-powered Production Intelligence Platform for monitoring distributed applications with 12 integrated modules, including Incident Management, AI Root Cause Analysis (RCA), Kafka Monitoring, Kubernetes Monitoring, Database Analytics, Deployment Tracking, Distributed Tracing, Timeline, AI Copilot, Notifications, and Administration.</li>
+                <li>Designed secure REST APIs with JWT-based authentication and Role-Based Access Control (RBAC) supporting Admin, SRE, Developer, and Viewer roles.</li>
+                <li>Built an AI-powered Operations Copilot with streaming responses to analyze incidents, explain root causes, assess deployment risks, and assist production troubleshooting using Claude Sonnet 4.5.</li>
+                <li>Developed interactive observability dashboards for monitoring application health, request throughput, error rates, latency, infrastructure status, deployments, and active incidents.</li>
+                <li>Implemented automated backend and end-to-end testing using PyTest and Playwright, achieving successful verification of authentication, dashboards, RBAC, incident workflows, and AI-assisted features.</li>
+              </ul>
+            </div>
+
+            {/* Mini India AI Marketplace */}
+            <div className="mb-4">
+              <div className="flex justify-between items-start flex-wrap gap-1 mb-1">
+                <h4 className="text-sm font-bold text-white">Mini India AI Marketplace</h4>
+              </div>
+              <p className="text-xs text-[#a855f7] italic mb-1.5 font-mono">
+                Tech Stack: React 19, FastAPI, Python, MongoDB, Spring Boot 3, PostgreSQL, Redis, OpenSearch, Docker, Kubernetes, Helm, GitHub Actions, Stripe, OpenAI GPT-4.1, Playwright, Tailwind CSS
+              </p>
+              <ul className="list-disc pl-4 text-xs text-gray-300 space-y-1">
+                <li>Architected and built a full-stack AI-powered e-commerce marketplace using React 19, FastAPI, MongoDB, and Tailwind CSS, implementing 20+ REST APIs, JWT session-cookie authentication, RBAC (Customer/Seller/Admin), and a Strategy-based payment abstraction supporting Stripe with plug-and-play integration for Revolut, Apple Pay, and Google Pay.</li>
+                <li>Developed Mira, an AI Shopping Assistant powered by OpenAI GPT-4.1 + RAG, enabling natural-language product discovery over a live catalog with Server-Sent Event (SSE) streaming for real-time conversational responses.</li>
+                <li>Engineered an automated Playwright scraping pipeline that bypassed JavaScript anti-bot protections, extracting and normalizing 980+ live products across 13 categories into MongoDB through idempotent ETL workflows.</li>
+                <li>Delivered a complete Stripe payment lifecycle including secure checkout sessions, webhook-driven payment reconciliation, coupon validation, address management, order tracking, and refund-ready transaction ledger.</li>
+                <li>Designed an enterprise-ready cloud architecture using Spring Boot 3 (Clean Architecture), PostgreSQL + Flyway, Redis caching, OpenSearch, Docker, Kubernetes (HPA, Ingress, PodDisruptionBudget), Helm, and GitHub Actions CI/CD.</li>
+              </ul>
+            </div>
+
+            {/* AI Career Coach Platform */}
+            <div className="mb-4">
+              <div className="flex justify-between items-start flex-wrap gap-1 mb-1">
+                <h4 className="text-sm font-bold text-white">AI Career Coach Platform</h4>
+              </div>
+              <p className="text-xs text-[#a855f7] italic mb-1.5 font-mono">
+                Tech Stack: Next.js 15, React, TypeScript, MongoDB, Node.js, Tailwind CSS, shadcn/ui, OpenAI GPT-5, Claude Sonnet 4.5, Gemini 2.5 Pro, Docker, GitHub Actions, Google OAuth, Microsoft Graph API, Monaco Editor
+              </p>
+              <ul className="list-disc pl-4 text-xs text-gray-300 space-y-1">
+                <li>Architected and delivered a production-grade AI Career Platform using Next.js 15, TypeScript, MongoDB, Tailwind CSS, and shadcn/ui, integrating 20+ AI-powered modules spanning resume optimization, job search, interview preparation, recruiter CRM, and career analytics.</li>
+                <li>Designed a multi-LLM routing framework supporting OpenAI GPT-5, Claude Sonnet 4.5, and Gemini 2.5 Pro, enabling model selection, structured JSON outputs, cost optimization, and fact-grounded prompting that prevents résumé hallucinations.</li>
+                <li>Built a modular job aggregation engine integrating Greenhouse, Lever, Ashby, and RemoteOK APIs, with parallel data fetching, intelligent deduplication, source telemetry, and AI-powered fallback recommendations.</li>
+                <li>Implemented an AI Interview Coach supporting behavioral, coding, system design, HR, managerial, and domain interviews with voice input, Monaco editor, SVG whiteboard, AI scoring across four dimensions, and personalized learning roadmaps.</li>
+                <li>Containerized the platform with Docker, automated testing and deployment through GitHub Actions, and built reusable, scalable application architecture for production deployment.</li>
               </ul>
             </div>
           </div>

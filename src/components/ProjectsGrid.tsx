@@ -19,6 +19,36 @@ interface ProjectData {
 
 const projectsData: ProjectData[] = [
   {
+    date: "MAR-2K25",
+    tag: "AI Observability & Cloud Operations",
+    title: "AI Production Intelligence Platform",
+    problem: "Lack of automated real-time incident diagnosis, root cause analysis, and unified observability across distributed microservice applications.",
+    solution: "Architected an enterprise-grade AI-powered Production Intelligence Platform with 12 integrated observability modules, secure JWT/RBAC authentication, streaming AI Operations Copilot (Claude Sonnet 4.5), and automated PyTest/Playwright testing suites.",
+    impact: "Streamlined operational troubleshooting, automated root cause analysis (RCA), and enabled real-time incident diagnosis across Kafka and Kubernetes clusters.",
+    architecture: "12-module observability pipeline, streaming SSE AI copilot routing, Kafka/K8s telemetry integration, role-based access control (RBAC).",
+    tech: ["Python", "React", "MongoDB", "Kafka", "Kubernetes", "Docker", "Claude Sonnet 4.5", "PyTest", "Playwright", "JWT"],
+  },
+  {
+    date: "FEB-2K25",
+    tag: "AI Marketplace & Strategy Payments",
+    title: "Mini India AI Marketplace",
+    problem: "High anti-bot scraping friction, complex payment reconciliation across multiple providers, and lack of real-time conversational product discovery in e-commerce.",
+    solution: "Architected a full-stack e-commerce marketplace with 20+ REST APIs, RAG-powered AI Shopping Assistant (Mira via GPT-4.1 SSE streaming), anti-bot Playwright scraping ETL pipeline for 980+ products, and Strategy-pattern payment abstraction supporting Stripe, Apple Pay, and Google Pay.",
+    impact: "Achieved 100% automated test coverage across 39 backend APIs and end-to-end workflows, seamless payment reconciliation, and real-time AI product recommendations.",
+    architecture: "Clean Architecture with Spring Boot 3 & FastAPI, PostgreSQL + Flyway, Redis caching, OpenSearch, Docker/Kubernetes HPA, Helm, GitHub Actions CI/CD.",
+    tech: ["React 19", "FastAPI", "Python", "MongoDB", "Spring Boot 3", "PostgreSQL", "Redis", "OpenSearch", "Docker", "Kubernetes", "Stripe", "OpenAI GPT-4.1"],
+  },
+  {
+    date: "JAN-2K25",
+    tag: "Multi-LLM Career & Recruitment Platform",
+    title: "AI Career Coach Platform",
+    problem: "LLM hallucinations in resume generation, fragmentation in job board aggregation, and lack of realistic domain-specific AI interview feedback.",
+    solution: "Delivered a production-grade AI platform with 20+ modules, multi-LLM routing engine (GPT-5, Claude Sonnet 4.5, Gemini 2.5 Pro), parallel job aggregator (Greenhouse, Lever, Ashby, RemoteOK), interactive AI Interview Coach with Monaco editor & SVG whiteboard, and Google/MS Graph integrations.",
+    impact: "Prevented resume hallucinations through fact-grounded prompting, optimized LLM costs, and enabled multi-dimensional candidate evaluation.",
+    architecture: "Multi-LLM fallback routing system, parallel API aggregator engine, containerized micro-frontends with Docker & GitHub Actions CI/CD.",
+    tech: ["Next.js 15", "React", "TypeScript", "MongoDB", "Node.js", "Tailwind CSS", "OpenAI GPT-5", "Claude Sonnet 4.5", "Gemini 2.5 Pro", "Docker", "Google OAuth", "Monaco Editor"],
+  },
+  {
     date: "JAN-2K25",
     tag: "Cloud-native Banking Platform",
     title: "Enterprise Banking Microservices Platform",

@@ -89,7 +89,7 @@ export default function About() {
           About Me - <span className="purple-text">Behind The Code!</span>
         </h2>
         <p>
-          I am a Software Engineer who thrives on building scalable systems,
+          I am a Senior Software Engineer who thrives on building scalable systems,
           designing robust backend architectures, and solving complex technical
           challenges. My professional journey is built on a foundation of
           continuous learning and adaptability, enabling me to deliver high-availability
